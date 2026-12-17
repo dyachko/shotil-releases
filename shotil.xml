@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+<channel>
+<title>Shotil</title>
+<sparkle:bundleIdentifier>com.robotage.shotil</sparkle:bundleIdentifier>
+<item>
+<title>Shotil 0.9.9-rc.3</title>
+<pubDate>Thu, 17 Dec 2026 14:18:45 +0000</pubDate>
+<sparkle:version>25</sparkle:version>
+<sparkle:shortVersionString>0.9.9-rc.3</sparkle:shortVersionString>
+<sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+<description sparkle:format="plain-text">Shotil 0.9.9 RC 3 · macOS 14+ · Apple Silicon
+
+Приложение получило новое имя и идентификатор. Закройте прежнюю версию и установите Shotil из DMG вручную. При первом запуске разрешите запись экрана, если macOS запросит доступ.
+</description>
+<enclosure url="https://github.com/dyachko/shotil-releases/releases/download/v0.9.9-rc.3/Shotil-0.9.9-rc.3-arm64.zip" length="4881730" type="application/octet-stream" sparkle:edSignature="i8WbtawcCiUe/z9yNUNW+aurkrpoZPfKRqDG6ZIX92SlN5CeevAe/nr9Mh3mZfBrAjadRtWg+WbjRoCFwFdODw=="></enclosure>
+</item>
+</channel>
+</rss><!-- sparkle-signatures:
+edSignature: BmSzl3eLT0JfTkfRgiO2BlbRaPcjNhxSDXR1vaQ8mPCK+Y9OjkzDWmcGDZQmRbRRwNceV/94JvGX1+qyy2nlCw==
+length: 1483
+-->
