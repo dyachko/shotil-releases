@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+<channel>
+<title>Shotilka</title>
+<sparkle:bundleIdentifier>com.dyachko.shotilka</sparkle:bundleIdentifier>
+<item>
+<title>Shotilka 0.9.9-rc.2</title>
+<pubDate>Thu, 17 Dec 2026 08:15:56 +0000</pubDate>
+<sparkle:version>24</sparkle:version>
+<sparkle:shortVersionString>0.9.9-rc.2</sparkle:shortVersionString>
+<sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+<description sparkle:format="plain-text">Shotilka 0.9.9 RC 2 · macOS 14+ · Apple Silicon
+
+В настройках обновлений теперь видны этап выпуска и номер сборки. Кнопка «История версий» открывает список релизов на GitHub.
+
+Пользователи RC 1 могут установить обновление через меню Shotilka → «Проверить обновления…». Для первой установки и перехода с Beta 2 используйте DMG.
+
+Предварительная сборка с локальной подписью без нотарификации Apple. macOS может заблокировать первый запуск.
+</description>
+<enclosure url="https://github.com/dyachko/shotilka-releases/releases/download/v0.9.9-rc.2/Shotilka-0.9.9-rc.2-arm64.zip" length="4833087" type="application/octet-stream" sparkle:edSignature="Pu5Z8x30Mgt1i+GAvXu9hOwcm4P6vs3jXjrrq2ZKSWS0RPkTVTDqNEe1m9Lh7njTzwR/8hcTcqvs7FNMsmq/BQ=="></enclosure>
+</item>
+</channel>
+</rss><!-- sparkle-signatures:
+edSignature: nPWiG5lIdYAWHA2Ah7YrMCkxl5hPBE7OGjCll0fhCR9YJzbeKhyQEGybF9EWt4RqUrUcGwarPjh8Hy0KfomHAQ==
+length: 1863
+-->
