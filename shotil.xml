@@ -5,19 +5,23 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 <title>Shotil</title>
 <sparkle:bundleIdentifier>com.robotage.shotil</sparkle:bundleIdentifier>
 <item>
-<title>Shotil 0.9.9-rc.3</title>
-<pubDate>Thu, 17 Dec 2026 14:18:45 +0000</pubDate>
-<sparkle:version>25</sparkle:version>
-<sparkle:shortVersionString>0.9.9-rc.3</sparkle:shortVersionString>
+<title>Shotil 1.0.0</title>
+<pubDate>Sun, 20 Dec 2026 08:33:54 +0000</pubDate>
+<sparkle:version>31</sparkle:version>
+<sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
 <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-<description sparkle:format="plain-text">Shotil 0.9.9 RC 3 · macOS 14+ · Apple Silicon
+<description sparkle:format="plain-text">Shotil 1.0 для macOS
 
-Приложение получило новое имя и идентификатор. Закройте прежнюю версию и установите Shotil из DMG вручную. При первом запуске разрешите запись экрана, если macOS запросит доступ.
+• Для снимка всего экрана нажмите ⌥⌘3. Shotil выберет монитор под указателем. При съёмке с задержкой отсчёт появится на выбранном мониторе.
+• Сочетания клавиш можно изменить в настройках. Shotil предупредит о конфликтах с известными системными командами.
+• При первом запуске инструменты крупнее и с подписями. Размер и состав панели можно настроить.
+• Для скрытия данных доступны мозаика и сплошная заливка. Для конфиденциальных данных используйте сплошную заливку.
+• Улучшены поиск по истории, обрезка снимков и экспорт в PDF.
 </description>
-<enclosure url="https://github.com/dyachko/shotil-releases/releases/download/v0.9.9-rc.3/Shotil-0.9.9-rc.3-arm64.zip" length="4881730" type="application/octet-stream" sparkle:edSignature="i8WbtawcCiUe/z9yNUNW+aurkrpoZPfKRqDG6ZIX92SlN5CeevAe/nr9Mh3mZfBrAjadRtWg+WbjRoCFwFdODw=="></enclosure>
+<enclosure url="https://github.com/dyachko/shotil-releases/releases/download/v1.0.0/Shotil-1.0.0-arm64.zip" length="4936471" type="application/octet-stream" sparkle:edSignature="rD4WpzVeaHzFq6q93TBnqCLHlQJklUehDXLn2fPMWx2lIkWLHciV4EQxY5pmBu+TAecXvKQhCPBc9Dcl29+eBA=="></enclosure>
 </item>
 </channel>
 </rss><!-- sparkle-signatures:
-edSignature: BmSzl3eLT0JfTkfRgiO2BlbRaPcjNhxSDXR1vaQ8mPCK+Y9OjkzDWmcGDZQmRbRRwNceV/94JvGX1+qyy2nlCw==
-length: 1483
+edSignature: 3ILmrWrzMoZb2OjrnZWsS8O6iJneF6W5m0BHu8NPyqZLOVESdURZuH/7k29q6Oaxj5FQZzbHlNrKVw2VJtc0Cg==
+length: 2085
 -->
