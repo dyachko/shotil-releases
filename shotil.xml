@@ -5,25 +5,28 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 <title>Shotil</title>
 <sparkle:bundleIdentifier>com.robotage.shotil</sparkle:bundleIdentifier>
 <item>
-<title>Shotil 1.1.0</title>
-<pubDate>Tue, 22 Dec 2026 09:25:19 +0000</pubDate>
-<sparkle:version>33</sparkle:version>
-<sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+<title>Shotil 1.2.0</title>
+<pubDate>Tue, 22 Dec 2026 16:58:19 +0000</pubDate>
+<sparkle:version>34</sparkle:version>
+<sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
 <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-<description sparkle:format="plain-text">Shotil 1.1 для macOS
+<description sparkle:format="plain-text">Shotil 1.2 для macOS
 
-• Текст вводится прямо на снимке, сразу нужным шрифтом, цветом и размером. Return завершает ввод, ⇧Return добавляет строку, Esc отменяет.
-• Чтобы исправить готовый текст или выноску, дважды щёлкните по ним инструментом выбора.
-• Длинный текст переносится у края снимка. Потяните за угол, чтобы изменить размер, или за боковую ручку, чтобы изменить ширину.
-• К тексту можно добавить подложку или обводку. Шрифт и стиль можно выбрать до начала ввода.
-• Полупрозрачные стрелки и выноски больше не темнеют в местах наложения.
-• Съёмка с прокруткой точнее соединяет кадры и подсказывает, если страница не сдвинулась.
-• При первом снимке окна запроса доступа больше не перекрывают друг друга. Знакомство с приложением не считается пройденным, если выйти из Shotil.
+• Shotil записывает видео: область, окно или весь экран. Нажмите ⌃⌥V или V на панели съёмки. Запись можно поставить на паузу.
+• Микрофон и звук Mac записываются отдельно. Перед записью видно, что включено, а в редакторе у каждого своя громкость.
+• Переключатель «Снимки | Видео» в боковой панели меняет всё окно. После записи видео сразу открывается в редакторе.
+• В редакторе видео можно обрезать начало и конец, вырезать куски, кадрировать, добавить подложку и зум. Кнопка «Зум по кликам» сама приближает места, где вы нажимали.
+• Исходная запись не меняется, любой шаг можно отменить.
+• Готовое видео сохраняется в MP4. Можно выбрать размер и качество и заранее увидеть примерный вес файла.
+• Снимки и записи можно переименовать: дважды щёлкните по названию в боковой панели.
+• Кнопки на панели съёмки раскрываются при наведении и показывают название.
+
+При первой записи с микрофоном macOS попросит доступ к нему. Запись видео проверена на macOS 27. На macOS 14 и 15 мы её пока не проверяли.
 </description>
-<enclosure url="https://github.com/dyachko/shotil-releases/releases/download/v1.1.0/Shotil-1.1.0-arm64.zip" length="5056679" type="application/octet-stream" sparkle:edSignature="6ONBqOOg7GwJRzbUsMKbNu2mAe7BgPQeomNEjKoyKzdUcGCcTMNMiDD3X6VkCwPxqqDTEqSrIMNRn4xH9qdxBQ=="></enclosure>
+<enclosure url="https://github.com/dyachko/shotil-releases/releases/download/v1.2.0/Shotil-1.2.0-arm64.zip" length="5657698" type="application/octet-stream" sparkle:edSignature="gRpHfJXzBcWKaWhp4u1pbt7ctrY7rw8/F6/RLpyg7lXWQcVu9x6fqwI0TFztAUfY1TZNMgeuYCeIfGExcFyUCA=="></enclosure>
 </item>
 </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 8d/Sf3Png63PIJKi18FCoPrWD6IeahmSdxla504Rkr01TeI39RYn2lZjglbdhYIMCy9Akc0HTa+NK/QOP0LIDQ==
-length: 2493
+edSignature: 3hUT3hl+MZVxQDl+xxhbDhA+3fg63OkokE8xYp1sbKEw0CnEg8NGjyzHmsN35bj0BndKatiH/B5Hvb5GaoeBDg==
+length: 2900
 -->
