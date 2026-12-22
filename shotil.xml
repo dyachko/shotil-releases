@@ -5,23 +5,25 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 <title>Shotil</title>
 <sparkle:bundleIdentifier>com.robotage.shotil</sparkle:bundleIdentifier>
 <item>
-<title>Shotil 1.0.0</title>
-<pubDate>Sun, 20 Dec 2026 08:33:54 +0000</pubDate>
-<sparkle:version>31</sparkle:version>
-<sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+<title>Shotil 1.1.0</title>
+<pubDate>Tue, 22 Dec 2026 09:25:19 +0000</pubDate>
+<sparkle:version>33</sparkle:version>
+<sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
 <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-<description sparkle:format="plain-text">Shotil 1.0 для macOS
+<description sparkle:format="plain-text">Shotil 1.1 для macOS
 
-• Для снимка всего экрана нажмите ⌥⌘3. Shotil выберет монитор под указателем. При съёмке с задержкой отсчёт появится на выбранном мониторе.
-• Сочетания клавиш можно изменить в настройках. Shotil предупредит о конфликтах с известными системными командами.
-• При первом запуске инструменты крупнее и с подписями. Размер и состав панели можно настроить.
-• Для скрытия данных доступны мозаика и сплошная заливка. Для конфиденциальных данных используйте сплошную заливку.
-• Улучшены поиск по истории, обрезка снимков и экспорт в PDF.
+• Текст вводится прямо на снимке, сразу нужным шрифтом, цветом и размером. Return завершает ввод, ⇧Return добавляет строку, Esc отменяет.
+• Чтобы исправить готовый текст или выноску, дважды щёлкните по ним инструментом выбора.
+• Длинный текст переносится у края снимка. Потяните за угол, чтобы изменить размер, или за боковую ручку, чтобы изменить ширину.
+• К тексту можно добавить подложку или обводку. Шрифт и стиль можно выбрать до начала ввода.
+• Полупрозрачные стрелки и выноски больше не темнеют в местах наложения.
+• Съёмка с прокруткой точнее соединяет кадры и подсказывает, если страница не сдвинулась.
+• При первом снимке окна запроса доступа больше не перекрывают друг друга. Знакомство с приложением не считается пройденным, если выйти из Shotil.
 </description>
-<enclosure url="https://github.com/dyachko/shotil-releases/releases/download/v1.0.0/Shotil-1.0.0-arm64.zip" length="4936471" type="application/octet-stream" sparkle:edSignature="rD4WpzVeaHzFq6q93TBnqCLHlQJklUehDXLn2fPMWx2lIkWLHciV4EQxY5pmBu+TAecXvKQhCPBc9Dcl29+eBA=="></enclosure>
+<enclosure url="https://github.com/dyachko/shotil-releases/releases/download/v1.1.0/Shotil-1.1.0-arm64.zip" length="5056679" type="application/octet-stream" sparkle:edSignature="6ONBqOOg7GwJRzbUsMKbNu2mAe7BgPQeomNEjKoyKzdUcGCcTMNMiDD3X6VkCwPxqqDTEqSrIMNRn4xH9qdxBQ=="></enclosure>
 </item>
 </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 3ILmrWrzMoZb2OjrnZWsS8O6iJneF6W5m0BHu8NPyqZLOVESdURZuH/7k29q6Oaxj5FQZzbHlNrKVw2VJtc0Cg==
-length: 2085
+edSignature: 8d/Sf3Png63PIJKi18FCoPrWD6IeahmSdxla504Rkr01TeI39RYn2lZjglbdhYIMCy9Akc0HTa+NK/QOP0LIDQ==
+length: 2493
 -->
